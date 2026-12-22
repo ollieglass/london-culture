@@ -197,4 +197,463 @@ URL:https://www.eventbrite.co.uk/e/private-view-lara-julian-the-fourth-state-tic
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:holes-positive-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270106T180000
+DTEND;TZID=Europe/London:20270106T200000
+SUMMARY:Holes\, Positive - Opening & Performance
+LOCATION:Great Pulteney Street Gallery\, 36 Great Pulteney Street\, London 
+ W1F 9NS
+DESCRIPTION:Free. Louise Ashcroft performs at the opening of a group show a
+ bout holes\, gaps and absence.\nhttps://www.artrabbit.com/events/holes-pos
+ itive
+URL:https://www.artrabbit.com/events/holes-positive
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:juan-de-la-rica-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270106T180000
+DTEND;TZID=Europe/London:20270106T200000
+SUMMARY:Juan de la Rica: I Didn't Plan This - Private View
+LOCATION:Kristin Hjellegjerde Gallery\, 36 Tanner Street\, London SE1 3LD
+DESCRIPTION:Paintings of figures that seem to escape their own frames. Towe
+ r Bridge gallery. No RSVP instructions listed.\nhttps://kristinhjellegjerd
+ e.com/exhibitions/625/overview/
+URL:https://kristinhjellegjerde.com/exhibitions/625/overview/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:experimenta-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270107T180000
+DTEND;TZID=Europe/London:20270107T200000
+SUMMARY:Experimenta - Private View
+LOCATION:Engine Room\, Acme Propeller Factory\, 165 Childers Street\, Londo
+ n SE8 5JR
+DESCRIPTION:Work by Soledad Bustos\, Asaki Kan and Ann Simberg. No RSVP ins
+ tructions listed.\nhttps://acme.org.uk/about/engine-room-programme/
+URL:https://acme.org.uk/about/engine-room-programme/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:debt-peckham-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270107T180000
+DTEND;TZID=Europe/London:20270107T210000
+SUMMARY:DEBT - Opening Private View
+LOCATION:The Old Waiting Room\, Peckham Rye Station\, Station Way\, London 
+ SE15 4RX
+DESCRIPTION:Twenty artists explore money\, insecurity and the value of work
+  in a Victorian station waiting room. RSVP via ARTSVP. Show details at htt
+ ps://www.ohshprojects.com/debt\nhttps://ohshprojects.artsvp.com/156e45
+URL:https://ohshprojects.artsvp.com/156e45
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shapes-things-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270107T180000
+DTEND;TZID=Europe/London:20270107T210000
+SUMMARY:Shapes & Things - Private View
+LOCATION:Fitzrovia Gallery\, 139 Whitfield Street\, London W1T 5EN
+DESCRIPTION:Group show of painting\, sculpture and design about childhood\,
+  memory and loss. Gallery welcomes visitors.\nhttps://fitzroviagallery.co.
+ uk/event/shapes-things/
+URL:https://fitzroviagallery.co.uk/event/shapes-things/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:molnar-crossings-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270107T183000
+DTEND;TZID=Europe/London:20270107T203000
+SUMMARY:Vera Molnar: 1% Disorder + CROSSINGS - Opening
+LOCATION:Thaddaeus Ropac\, Ely House\, 37 Dover Street\, London W1S 4NJ
+DESCRIPTION:Two shows open together. Molnar explores what happens when a ru
+ le governing a drawing is disturbed. No RSVP instructions listed. Second s
+ how at https://ropac.net/exhibitions/818-crossings\nhttps://ropac.net/exhi
+ bitions/819-vera-molnar
+URL:https://ropac.net/exhibitions/819-vera-molnar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zixi-liu-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270109T140000
+DTEND;TZID=Europe/London:20270109T170000
+SUMMARY:Zixi Liu: Spring Lives in Its Stomach - Private View
+LOCATION:Pi Artworks\, Unit 6\, Perseverance Works\, 25-27 Hackney Road\, L
+ ondon E2 7NX
+DESCRIPTION:Free Saturday afternoon private view with drinks. New oil paint
+ ings about growth and transformation.\nhttps://www.artrabbit.com/events/zi
+ xi-liu-spring-lives-in-its-stomach
+URL:https://www.artrabbit.com/events/zixi-liu-spring-lives-in-its-stomach
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vronskaya-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270111T180000
+DTEND;TZID=Europe/London:20270111T200000
+SUMMARY:Eugenie Vronskaya: Perpetual Iteration - Opening
+LOCATION:The Heatherley School of Fine Art\, 75 Lots Road\, London SW10 0RN
+DESCRIPTION:Free. More than forty self-portraits in paint and drawing\, str
+ etching back to 1982.\nhttps://www.artrabbit.com/events/perpetual-iteratio
+ n-eugenie-vronskaya
+URL:https://www.artrabbit.com/events/perpetual-iteration-eugenie-vronskaya
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:works-on-paper-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270112T183000
+DTEND;TZID=Europe/London:20270112T203000
+SUMMARY:Works on Paper 2027 - Private View
+LOCATION:The Gallery at Green & Stone\, 251 Fulham Road\, London SW3 6HY
+DESCRIPTION:Centenary exhibition. The gallery lists the private view on its
+  artist information page. Check guest access with the gallery before trave
+ lling.\nhttps://www.thegalleryatgreenandstone.com/works-on-paper-2027
+URL:https://www.thegalleryatgreenandstone.com/works-on-paper-2027
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cure-in-this-land-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270113T180000
+DTEND;TZID=Europe/London:20270113T213000
+SUMMARY:The Cure Is in This Land - Opening Night
+LOCATION:Studio 1\, 458 Hackney Road\, London E2 9EG
+DESCRIPTION:Group show responding to pandemic politics. The organiser has m
+ oved the opening from Four Corners to Studio 1. Entry terms unspecified.\n
+ https://www.alexanderheaton.art/news-1
+URL:https://www.alexanderheaton.art/news-1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-then-now-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T180000
+DTEND;TZID=Europe/London:20270114T200000
+SUMMARY:Jasia Reichardt: AI Then & Now - Preview
+LOCATION:Gazelli Art House\, 39 Dover Street\, London W1S 4NN
+DESCRIPTION:Free. Register on Eventbrite. The curator of Cybernetic Serendi
+ pity revisits the relationship between artists and computers with work by 
+ 50 artists.\nhttps://www.eventbrite.co.uk/e/preview-jasia-reichardt-ai-the
+ n-now-tickets-2006723406729
+URL:https://www.eventbrite.co.uk/e/preview-jasia-reichardt-ai-then-now-tick
+ ets-2006723406729
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alex-katz-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T180000
+DTEND;TZID=Europe/London:20270114T200000
+SUMMARY:Alex Katz: A Centenary - Opening Reception
+LOCATION:Timothy Taylor\, 15 Bolton Street\, London W1J 8BG
+DESCRIPTION:A survey of Alex Katz across several decades. No RSVP instructi
+ ons listed.\nhttps://www.timothytaylor.com/exhibitions/267-alex-katz-a-cen
+ tenary/
+URL:https://www.timothytaylor.com/exhibitions/267-alex-katz-a-centenary/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holley-lewis-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T180000
+DTEND;TZID=Europe/London:20270114T200000
+SUMMARY:Lonnie Holley & Tau Lewis: you can always find me - Opening Recepti
+ on
+LOCATION:Edel Assanti\, 1B Little Titchfield Street\, London W1W 7BU
+DESCRIPTION:Paintings and sculptures made during a shared residency in Suff
+ olk. Fitzrovia gallery. No RSVP instructions listed.\nhttps://edelassanti.
+ com/exhibitions/195-lonnie-holley-tau-lewis-you-can-always/
+URL:https://edelassanti.com/exhibitions/195-lonnie-holley-tau-lewis-you-can
+ -always/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:childers-street-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T180000
+DTEND;TZID=Europe/London:20270114T200000
+SUMMARY:Deptford Childers Street Project - Private View
+LOCATION:Engine Room\, Acme Propeller Factory\, 165 Childers Street\, Londo
+ n SE8 5JR
+DESCRIPTION:Part of the Engine Room programme in Deptford. No RSVP instruct
+ ions listed.\nhttps://acme.org.uk/about/engine-room-programme/
+URL:https://acme.org.uk/about/engine-room-programme/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anholt-nassauer-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T180000
+DTEND;TZID=Europe/London:20270114T200000
+SUMMARY:Catherine Anholt & Rebecca Nassauer: A Mother’s Love - Opening
+LOCATION:Josh Lilley\, 44-46 Riding House Street\, London W1W 7EX
+DESCRIPTION:Two-person exhibition of painting and sculpture. Check entry te
+ rms with the gallery.\nhttps://www.artrabbit.com/events/catherine-anholt-r
+ ebecca-nassauer
+URL:https://www.artrabbit.com/events/catherine-anholt-rebecca-nassauer
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:angela-palmer-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T180000
+DTEND;TZID=Europe/London:20270114T200000
+SUMMARY:Angela Palmer: You Don't Know What You've Got Till It's Gone - Open
+ ing
+LOCATION:Pangolin London\, Kings Place\, 90 York Way\, London N1 9AG
+DESCRIPTION:Free. Palmer turns migration data and sound recordings into scu
+ lptures of endangered species.\nhttps://www.artrabbit.com/events/angela-pa
+ lmer-you-dont-know-what-youve-got-till-its-gone
+URL:https://www.artrabbit.com/events/angela-palmer-you-dont-know-what-youve
+ -got-till-its-gone
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-crossing-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T180000
+DTEND;TZID=Europe/London:20270114T213000
+SUMMARY:The Crossing - Private View & Performance
+LOCATION:art’otel London Hoxton\, 1-3 Rivington Street\, London EC2A 3DT
+DESCRIPTION:Free. RSVP on the exhibition site. Art duo ØLali and choreogra
+ pher Valentino Zucchetti bring dance and AI together.\nhttps://aiasasource
+ forgood.com/
+URL:https://aiasasourceforgood.com/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:echoes-of-love-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270114T183000
+DTEND;TZID=Europe/London:20270114T203000
+SUMMARY:Echoes of Love's House - Opening
+LOCATION:James Freeman Gallery\, 354 Upper Street\, London N1 0PD
+DESCRIPTION:Free. Nanci Byrne and Guillermo Martin Bermejo explore decorati
+ on in contemporary art.\nhttps://www.artrabbit.com/events/echoes-of-loves-
+ house
+URL:https://www.artrabbit.com/events/echoes-of-loves-house
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:residue-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270115T180000
+DTEND;TZID=Europe/London:20270115T210000
+SUMMARY:Becoming of Residue - Opening Night
+LOCATION:Firepit\, Red Room\, Ground Floor\, 10 Cutter Lane\, London SE10 0
+ XX
+DESCRIPTION:Free\, just turn up. WARP artists explore traces left by change
+  through physical and digital work.\nhttps://www.firepit.art/whats-on/
+URL:https://www.firepit.art/whats-on/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condo-sat-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270116T120000
+DTEND;TZID=Europe/London:20270116T180000
+SUMMARY:Condo London - Saturday Preview
+LOCATION:Various London galleries\, see map
+DESCRIPTION:London galleries host visiting galleries for a joint preview we
+ ekend. One possible start is Union Pacific\, 15 West Central Street\, WC1A
+  1JJ\, then Phillida Reid\, 10-16 Grape Street. See the map for other venu
+ es.\nhttps://www.condocomplex.org/london/
+URL:https://www.condocomplex.org/london/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:residues-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270116T150000
+DTEND;TZID=Europe/London:20270116T160000
+SUMMARY:The Residues - Closing Conversation
+LOCATION:Proposition\, 279 Cambridge Heath Road\, London E2 0EL
+DESCRIPTION:Free\, RSVP via Eventbrite. Onya McCausland talks with Ben Tufn
+ ell about making pigments from former mining landscapes.\nhttps://www.even
+ tbrite.co.uk/e/onya-mccausland-and-ben-tufnell-in-conversation-finissage-o
+ f-the-residues-tickets-2004963718454
+URL:https://www.eventbrite.co.uk/e/onya-mccausland-and-ben-tufnell-in-conve
+ rsation-finissage-of-the-residues-tickets-2004963718454
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condo-sun-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270117T120000
+DTEND;TZID=Europe/London:20270117T180000
+SUMMARY:Condo London - Sunday Preview
+LOCATION:Various London galleries\, see map
+DESCRIPTION:Second day of the gallery preview weekend. South London options
+  include Corvi-Mora and greengrassi at 1a Kempsford Road\, SE11 4NU\, and 
+ The Sunday Painter at 117-119 South Lambeth Road\, SW8 1XA. See the full m
+ ap.\nhttps://www.condocomplex.org/london/
+URL:https://www.condocomplex.org/london/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:london-art-fair-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270119T170000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:London Art Fair - Preview Evening (paid ticket)
+LOCATION:Business Design Centre\, 52 Upper Street\, London N1 0QH
+DESCRIPTION:Public preview from 5pm. Tickets listed at £42.75 in advance o
+ r £47 on the door. Check current price and availability. The earlier VIP 
+ session is invitation only.\nhttps://londonartfair.seetickets.com/content/
+ ticket-options
+URL:https://londonartfair.seetickets.com/content/ticket-options
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taro-tabuchi-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270119T173000
+DTEND;TZID=Europe/London:20270119T193000
+SUMMARY:Taro Tabuchi: Landscapes in White - Private View
+LOCATION:Maud & Mabel\, 10 Perrins Court\, Hampstead\, London NW3 1QS
+DESCRIPTION:White porcelain shaped by wood firing and ash. First UK solo ex
+ hibition. No RSVP instructions listed.\nhttps://maudandmabel.com/pages/for
+ thcoming-exhibition-landscapes-in-white
+URL:https://maudandmabel.com/pages/forthcoming-exhibition-landscapes-in-whi
+ te
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:who-wears-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270120T180000
+DTEND;TZID=Europe/London:20270120T200000
+SUMMARY:Who Wears the Future? - Private View
+LOCATION:October Gallery\, 24 Old Gloucester Street\, London WC1N 3AL
+DESCRIPTION:Register on Eventbrite. Masks\, textiles and wearable art made 
+ with young people and community groups\, drawing on Carnival and masquerad
+ e.\nhttps://www.eventbrite.co.uk/e/private-view-who-wears-the-future-ticke
+ ts-2005638301149
+URL:https://www.eventbrite.co.uk/e/private-view-who-wears-the-future-ticket
+ s-2005638301149
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mary-cassatt-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270121T170000
+DTEND;TZID=Europe/London:20270121T190000
+SUMMARY:Pictures of Health: Mary Cassatt and the Illustrated Press - Openin
+ g Reception
+LOCATION:Peltz Gallery\, Birkbeck\, 43 Gordon Square\, London WC1H 0PD
+DESCRIPTION:Book via Birkbeck. How magazines used Cassatt’s paintings of 
+ mothers and children in arguments about health and parenthood.\nhttps://ww
+ w.bbk.ac.uk/events/event/68295/opening-reception-pictures-of-health-mary-c
+ assatt
+URL:https://www.bbk.ac.uk/events/event/68295/opening-reception-pictures-of-
+ health-mary-cassatt
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pace-degrees-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270121T180000
+DTEND;TZID=Europe/London:20270121T200000
+SUMMARY:Pace and Degrees of Differentiation - Opening
+LOCATION:APT Gallery\, 6 Creekside\, Deptford\, London SE8 4SA
+DESCRIPTION:Nine artists on slowness and the time it takes to make things b
+ y hand. No RSVP instructions listed.\nhttps://aptstudios.org/20262027pacea
+ nddegreesofdifferentation
+URL:https://aptstudios.org/20262027paceanddegreesofdifferentation
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jacqueline-de-jong-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270121T180000
+DTEND;TZID=Europe/London:20270121T200000
+SUMMARY:Jacqueline de Jong - Opening
+LOCATION:Pippy Houldsworth Gallery\, 6 Heddon Street\, London W1B 4BT
+DESCRIPTION:Free. Painting exhibition. Sprovieri also has a private view at
+  23 Heddon Street from 6 to 8pm.\nhttps://www.artrabbit.com/events/jacquel
+ ine-de-jong
+URL:https://www.artrabbit.com/events/jacqueline-de-jong
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anatura-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270121T180000
+DTEND;TZID=Europe/London:20270121T200000
+SUMMARY:Giorgio Andreotta Calò: ANATURA - Private View
+LOCATION:Sprovieri\, 23 Heddon Street\, London W1B 4BQ
+DESCRIPTION:Check entry terms with Sprovieri. Pippy Houldsworth Gallery als
+ o has an opening at 6 Heddon Street from 6 to 8pm.\nhttps://www.newexhibit
+ ions.com/e/69737
+URL:https://www.newexhibitions.com/e/69737
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2000-clouds-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270121T180000
+DTEND;TZID=Europe/London:20270121T203000
+SUMMARY:Luke Chin-Joseph: 2000 Clouds - Opening
+LOCATION:Camberwell Space\, Camberwell College of Arts\, 45-65 Peckham Road
+ \, London SE5 8UF
+DESCRIPTION:Free\, booking essential. Sculptures assembled from found mater
+ ials and personal gifts. Refreshments provided. Exhibition details at http
+ s://www.arts.ac.uk/whats-on/opening-event-2000-clouds-luke-chin-joseph\nht
+ tps://www.eventbrite.co.uk/e/opening-event-2000-clouds-luke-chin-joseph-ti
+ ckets-2006056491969
+URL:https://www.eventbrite.co.uk/e/opening-event-2000-clouds-luke-chin-jose
+ ph-tickets-2006056491969
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faces-figures-2027@london-culture
+DTSTAMP:20261222T232505Z
+DTSTART;TZID=Europe/London:20270121T180000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:Faces & Figures - Private View
+LOCATION:Espacio Gallery\, 159 Bethnal Green Road\, London E2 7DG
+DESCRIPTION:Group show of portraits and figurative work. See the gallery’
+ s private views list for updates.\nhttps://www.espaciogallery.com/private-
+ viewings.html
+URL:https://www.espaciogallery.com/private-viewings.html
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
